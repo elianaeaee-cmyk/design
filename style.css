@@ -1,0 +1,38 @@
+
+body {
+    background-color: lightpink;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: purple;
+}
+
+p {
+    color: darkblue;
+}
+
+nav {
+    background-color: white;
+    padding: 15px;
+}
+
+nav a {
+    margin: 15px;
+    color: purple;
+}
+
+img {
+    border: 3px solid purple;
+}
+
+.border {
+    border: 2px solid purple;
+    padding: 15px;
+    margin: 20px;
+}
+
+h4 {
+    font-family: Georgia;
+}
